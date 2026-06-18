@@ -1,0 +1,26 @@
+# Data files — download from Kaggle (see data/README.md)
+data/weather/
+data/system/
+data/prices/
+*.csv
+*.xlsx
+
+# Model outputs
+outputs/
+*.joblib
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
